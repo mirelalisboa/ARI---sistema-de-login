@@ -15,7 +15,7 @@ e aqui, estilizamos o nosso site, e o deixamos como nos queriamos
 
   para no final ele perecer como isso aqui: 
   <img width="1918" height="949" alt="image" src="https://github.com/user-attachments/assets/96cd7f53-4883-4df7-b8b2-f5d1b7f48f3b" />
-  e com paginas de acesso negado e acesso liberado
+  e com paginas de acesso negado e acesso liberado:
   <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/79db18ab-1760-4baa-b2bf-bccc8829d55a" />
   <img width="1919" height="1029" alt="image" src="https://github.com/user-attachments/assets/f1253bae-a878-42a0-a1f5-be46a7c5a87a" />
 
