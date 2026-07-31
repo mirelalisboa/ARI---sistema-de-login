@@ -6,10 +6,10 @@ a experiencia e otima para quem ainda não tinha contato com nada disso por isso
 aqui, criamos o backend, o que roda por traz. 
 <img width="823" height="573" alt="image" src="https://github.com/user-attachments/assets/249f2601-df08-4a54-b6c7-404f64f08d80" />
 
-aqui, colocamos como queriamos que as informações no nosso site, e como a queriamos 
+aqui, colocamos como queriamos que as informações no nosso site, e como a queriamos:
 <img width="1007" height="594" alt="image" src="https://github.com/user-attachments/assets/50ef8933-ea87-49ea-8ebb-c542796fefba" />
 
-e aqui, estilizamos o nosso site, e o deixamos como nos queriamos
+e aqui, estilizamos o nosso site, e o deixamos como nos queriamos.
 
 (a cidade do fundo e lisboa, como meu sobrenome 😄)
 
